@@ -419,8 +419,10 @@ button:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:2px so
 .log-row.good b{color:var(--jade)}
 .log-row.bad b,.log-row.bad p{color:var(--seal)}
 .log-row.warn b{color:var(--ochre)}
-.save-actions{display:flex;gap:16px;margin-top:16px}
-.save-actions .small-btn{min-height:42px;padding:6px 18px}
+.save-actions{display:flex;flex-wrap:wrap;gap:16px;margin-top:16px}
+.save-actions .small-btn{min-height:44px;padding:6px 18px}
+#chronSaveBtn{border-color:var(--ink);background:var(--ink);color:var(--paper-hi);transform:none}
+#chronSaveBtn:hover{border-color:var(--ink-2);background:var(--ink-2)}
 
 /* ---------- 信笺弹窗 ---------- */
 .modal-mask{position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:24px;background:rgba(10,7,4,.72)}
